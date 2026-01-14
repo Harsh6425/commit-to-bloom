@@ -1,0 +1,27 @@
+/* Commit-to-Bloom - Additional Styles */
+
+/* Base Styles */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Quicksand", sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+/* Ensure animations work properly */
+.animate-fade-in {
+  opacity: 0;
+  animation: fadeIn 0.8s ease-out forwards;
+}
+
+/* Scrollbar is already styled in index.html */
+
+/* Focus states for accessibility */
+button:focus-visible,
+input:focus-visible {
+  outline: 2px solid #ff69b4;
+  outline-offset: 2px;
+}
